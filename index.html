@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, achieve your goals!</p>
+        </header>
+
+        <form id="task-form">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Enter your task..."
+                autocomplete="off"
+            >
+            <button type="submit">Add Task +</button>
+        </form>
+
+        <div class="task-info">
+            <p id="task-count">0 tasks left</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="done">Done</button>
+        </div>
+
+        <ul id="task-list"></ul>
+
+        <div class="bottom">
+            <button id="clear-completed">
+                Clear Completed
+            </button>
+        </div>
+
+        <footer>
+            <p>Stay Focused. Stay Productive!</p>
+            <p>Created by Manimegalai</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
